@@ -1,0 +1,19 @@
+display_name: "信创堡垒机平台招投标商机雷达"
+display_name_en: "Xinchuang Bastion Platform Tender Radar"
+short_description: "发现信创堡垒机与运维安全审计平台采购商机，核验信创适配范围、授权点数与会话录屏及部署验收条款"
+description: "查询以信创／国产化堡垒机平台（运维安全审计系统）为标的的招标公告、中标（成交）结果、采购意向与变更澄清，覆盖信创堡垒机与堡垒主机、统一运维管控与运维操作审计平台、账号集中与权限管控、单点登录与命令／会话录屏审计、数据库运维审计及配套服务端，以及首次平台／软件许可采购、授权扩容与续费订阅、配套部署实施与验收交付。按项目类别、地区、时间、金额、采购人和企业筛选，输出项目清单、关键字段、公告原文链接与核验状态；默认全国近30天第1页，分析默认近6个月采样。区分平台首次采购、授权扩容与续费、配套部署实施三类业务形态。信创适配范围、产品形态与功能模块、授权点数与年限、部署方式、兼容与互认证要求、供货与实施、验收与质保一律以公告原文为准，不预设品牌、型号与授权规模，不评价审计与防护能力，不代为选型、报价或投标。排除非信创口径的通用运维审计设备、软件定制开发、日志与数据库审计设备、等保测评与安全托管服务、信创整机替换与适配改造工程。"
+default_prompt: "使用 $xinchuang-bastion-platform-tender-opportunity-radar 查找信创堡垒机平台采购商机，并依据公告核验信创适配范围、授权点数与年限、会话录屏与命令审计模块及部署验收条款。"
+examples_zh:
+  - "查全国近30天信创堡垒机平台采购的招标公告，先看第1页。"
+  - "核验这份运维安全审计系统招标是否写明信创适配范围、授权点数与年限、会话录屏与命令审计模块、部署方式与验收要求。"
+  - "分析近6个月信创堡垒机公告的地区分布，区分首次平台采购、授权扩容与续费、配套部署实施，说明样本范围与限制。"
+examples_en:
+  - "Find Xinchuang bastion platform tenders nationwide from the last 30 days and show the first page."
+  - "Verify whether this operations security audit tender states the Xinchuang adaptation scope, licence counts and terms, session recording and command audit modules, deployment and acceptance requirements."
+  - "Analyze the regional distribution of Xinchuang bastion notices over the last six months, separating first-time procurement, licence expansion and renewals, and deployment services, and state the sample limits."
+interface:
+  display_name: "信创堡垒机平台招投标商机雷达"
+  short_description: "发现信创堡垒机与运维安全审计平台采购商机，核验信创适配范围、授权点数与会话录屏及部署验收条款"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $xinchuang-bastion-platform-tender-opportunity-radar 查找并核验信创堡垒机平台采购商机。"
